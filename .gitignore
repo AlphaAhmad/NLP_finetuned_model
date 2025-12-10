@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Model Checkpoints & Trained Models (LARGE FILES - Don't commit!)
+qwen2.5_finetuned/
+models_dir/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Training Logs
+logs/
+wandb/
+tensorboard/
+*.log
+
+# Unsloth Cache
+unsloth_compiled_cache/
+
+# Temporary/Enhancement Scripts (if you don't want to track them)
+enhance_dataset_v2.py
+enhance_dataset_complete.py
+
+# System Files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDEs
+.vscode/
+.idea/
+*.code-workspace
+
+dataset.json
+
+# Keep these files (explicitly NOT ignored):
+# - dataset.json (original dataset)
+# - dataset_enhanced.json (enhanced dataset)
+# - FineTuning.ipynb (your main notebook)
+# - README.md (documentation)
+# - *.md (documentation files)
+
